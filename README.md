@@ -14,14 +14,6 @@ Watch Bubble Sort, Selection Sort, and Insertion Sort work step by step with ani
 - **Frontend:** HTML, CSS, Bootstrap 5, JavaScript
 - **No database** — pure algorithmic logic
 
-## 🚀 How to Run
-
-**1. Clone the repo**
-
-```bash
-git clone https://github.com/HalaMedhat/sorting-visualizer.git
-cd sorting-visualizer
-```
 
 **2. Install dependencies**
 
